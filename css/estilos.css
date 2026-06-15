@@ -1,0 +1,233 @@
+
+
+body{
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    background:#f5f9fc;
+
+}
+
+main{
+
+    min-height:80vh;
+
+}
+
+
+
+.navbar{
+
+    transition:0.4s;
+
+}
+
+.navbar-brand{
+
+    font-size:1.5rem;
+
+}
+
+
+
+.carousel-item img{
+
+    height:500px;
+
+    object-fit:cover;
+
+}
+
+.carousel-caption{
+
+    background:rgba(0,0,0,.5);
+
+    border-radius:10px;
+
+    padding:20px;
+
+}
+
+
+
+.card{
+
+    border:none;
+
+    transition:0.4s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 10px 20px rgba(0,0,0,.2);
+
+}
+
+
+
+.galeria-card{
+
+    overflow:hidden;
+
+}
+
+.galeria-card img{
+
+    height:250px;
+
+    object-fit:cover;
+
+    transition:0.5s;
+
+}
+
+.galeria-card:hover img{
+
+    transform:scale(1.08);
+
+}
+
+
+
+.btn{
+
+    transition:0.4s;
+
+}
+
+.btn:hover{
+
+    transform:scale(1.05);
+
+}
+
+
+
+form input,
+
+form textarea,
+
+form select{
+
+    border-radius:10px;
+
+}
+
+form input:focus,
+
+form textarea:focus,
+
+form select:focus{
+
+    box-shadow:0 0 10px rgba(13,110,253,.3);
+
+}
+
+
+
+table{
+
+    background:white;
+
+}
+
+thead{
+
+    text-align:center;
+
+}
+
+tbody{
+
+    text-align:center;
+
+}
+
+
+
+footer{
+
+    margin-top:40px;
+
+}
+
+
+
+h1{
+
+    animation:aparecer 1s ease;
+
+}
+
+.card{
+
+    animation:subir .8s ease;
+
+}
+
+@keyframes aparecer{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(-30px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+@keyframes subir{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+
+@media(max-width:768px){
+
+.carousel-item img{
+
+    height:300px;
+
+}
+
+.carousel-caption h2{
+
+    font-size:22px;
+
+}
+
+.carousel-caption p{
+
+    font-size:14px;
+
+}
+
+}
